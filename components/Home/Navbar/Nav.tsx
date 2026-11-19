@@ -2,10 +2,10 @@
 "use client";
 
 import Link from "next/link";
-import Logo from "../Helper/Logo";
+import Logo from "../../Helper/Logo";
 import { Navlinks } from "@/Constant/Constant";
 import { Download, MenuIcon } from "lucide-react";
-import ThemeToggler from "../Helper/ThemeToggler";
+import ThemeToggler from "../../Helper/ThemeToggler";
 import { useEffect, useState } from "react";
 
 type Props = {

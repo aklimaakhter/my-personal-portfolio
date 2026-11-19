@@ -1,10 +1,10 @@
 import React from 'react'
-import ThemeToggler from '../Helper/ThemeToggler'
+import Hero from './Hero/Hero'
 
 const Home = () => {
   return (
     <div className='overflow-hidden h-[2000px]'>
-        
+        <Hero></Hero>
     </div>
   )
 }
