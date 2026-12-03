@@ -3,19 +3,16 @@ import {
   Cloud,
   Code2,
   Coffee,
-  Cpu,
   Database,
   GitBranch,
   Globe,
   GraduationCap,
   Layers,
-  Layout,
   Mail,
   MapPin,
   Palette,
   Phone,
   Server,
-  Smartphone,
   Terminal,
 } from "lucide-react";
 
@@ -41,19 +38,19 @@ export const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "hello@johndoe.dev",
-    href: "mailto:hello@johndoe.dev",
+    value: "aklima00191@gmail.com",
+    href: "mailto:aklima00191@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: "01913674638",
+    href: "tel:+8801913674638",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "San Francisco, CA",
+    value: "Kishoregonj, Bangladesh",
     href: "#",
   },
 ];
@@ -67,18 +64,27 @@ export const socialLinks = [
 export const experiences = [
   {
     type: "education",
+    title: "Advanced Full-Stack Web Development",
+    company: "Programming Hero",
+    period: "2026",
+    description:
+      "Advanced full-stack course focused on building production-style applications with type-safe code, relational databases, and modern deployment workflows.",
+    technologies: ["TypeScript", "Next.js", "Node.js", "Prisma", "PostgreSQL"],
+  },
+  {
+    type: "education",
     title: "Web Development (Frontend & Backend)",
     company: "Programming Hero",
-    period: "Completed",
+    period: "2022 - 2023",
     description:
       "Completed a hands-on web development course covering both frontend and backend. Built real-world projects and learned modern development workflows.",
-    technologies: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
+    technologies: ["JavaScript", "React", "Node.js", "MongoDB"],
   },
   {
     type: "education",
     title: "Web Design",
     company: "Creative IT",
-    period: "Completed",
+    period: "2021",
     description:
       "Learned the fundamentals of web design, including layout, responsive design, and building clean, user-friendly interfaces.",
     technologies: ["HTML", "CSS", "Responsive Design", "UI Design"],
@@ -87,7 +93,7 @@ export const experiences = [
     type: "education",
     title: "Master of Business Studies (MBS)",
     company: "Govt. Gurudayal College (National University)",
-    period: "Completed",
+    period: "2013",
     description:
       "Completed postgraduate studies in business, building strong analytical, management, and communication skills.",
     technologies: ["Business Studies", "Management", "Communication"],
@@ -96,7 +102,7 @@ export const experiences = [
     type: "education",
     title: "Bachelor of Business Studies (BBS)",
     company: "Govt. Gurudayal College (National University)",
-    period: "Completed",
+    period: "2009",
     description:
       "Completed undergraduate studies in business, building a strong foundation in management and business principles.",
     technologies: ["Business Studies", "Management", "Teamwork"],
