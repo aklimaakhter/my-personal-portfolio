@@ -1,9 +1,9 @@
 import SectionHeading from '@/components/Helper/SectionHeading'
-import { experiences } from '@/public/data'
+import { educations} from '@/public/data'
 import { Briefcase, GraduationCap } from 'lucide-react'
 import React from 'react'
 
-const Experience = () => {
+const Education = () => {
     return (
         <div className='py-16 bg-gray-100 dark:bg-gray-900'>
             <SectionHeading
@@ -15,7 +15,7 @@ const Experience = () => {
                 {/* timeline line */}
                 <div className='absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-linear-to-b from-blue-400 to-blue-900 md:translate-x-px'></div>
 
-                {experiences.map((item, index) => {
+                {educations.map((item, index) => {
                     return (
                         <div
                             key={index}
@@ -66,4 +66,4 @@ const Experience = () => {
     )
 }
 
-export default Experience
+export default Education

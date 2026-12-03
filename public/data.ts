@@ -56,12 +56,12 @@ export const contactInfo = [
 ];
 
 export const socialLinks = [
-  { icon: FaGithub, href: "https://github.com", label: "GitHub" },
-  { icon: FaLinkedinIn, href: "https://linkedin.com", label: "LinkedIn" },
+  { icon: FaGithub, href: "https://github.com/aklimaakhter", label: "GitHub" },
+  { icon: FaLinkedin, href: "https://www.linkedin.com/in/aklima-akhter-3b9b1a140/", label: "LinkedIn" },
   { icon: FaTwitter, href: "https://twitter.com", label: "Twitter" },
 ];
 
-export const experiences = [
+export const educations = [
   {
     type: "education",
     title: "Advanced Full-Stack Web Development",
@@ -110,8 +110,8 @@ export const experiences = [
 ];
 
 export const footerSocialLinks = [
-  { icon: FaGithub, href: "https://github.com", label: "GitHub" },
-  { icon: FaLinkedin, href: "https://linkedin.com", label: "LinkedIn" },
+  { icon: FaGithub, href: "https://github.com/aklimaakhter", label: "GitHub" },
+  { icon: FaLinkedin, href: "https://www.linkedin.com/in/aklima-akhter-3b9b1a140/", label: "LinkedIn" },
   { icon: FaTwitter, href: "https://twitter.com", label: "Twitter" },
   { icon: Mail, href: "mailto:aklima00191@gmail.com", label: "Email" },
 ];
