@@ -35,40 +35,7 @@ export const highlights = [
   { icon: Coffee, text: "Powered by coffee & curiosity" },
 ];
 
-export const userReviewData = [
-  {
-    id: 1,
-    name: "John Doe",
-    profession: "Real Estate Agent",
-    userImage: "/images/u1.jpg",
-    review:
-      "A wonderful experience! The platform made it easy to find exactly what I needed. lorem ipsum dolor sit ame",
-  },
-  {
-    id: 2,
-    name: "Mike Smith",
-    profession: "Business Owner",
-    userImage: "/images/u2.jpg",
-    review:
-      "Great selection of properties and seamless process. Highly recommended for anyone looking to invest.",
-  },
-  {
-    id: 3,
-    name: "Alex Johnson",
-    profession: "Web developer",
-    userImage: "/images/u3.jpg",
-    review:
-      "The website helped me find my dream home quickly and hassle-free. Exceptional service!",
-  },
-  {
-    id: 4,
-    name: "Emily Clark",
-    profession: "Interior Designer",
-    userImage: "/images/u4.jpg",
-    review:
-      "Fantastic range of properties with clear details. The best platform for home and design inspiration!",
-  },
-];
+
 
 export const contactInfo = [
   {
@@ -99,49 +66,40 @@ export const socialLinks = [
 
 export const experiences = [
   {
-    type: "work",
-    title: "Senior Full-Stack Developer",
-    company: "TechCorp Inc.",
-    period: "2022 - Present",
+    type: "education",
+    title: "Web Development (Frontend & Backend)",
+    company: "Programming Hero",
+    period: "Completed",
     description:
-      "Leading development of enterprise SaaS products. Mentoring junior developers and implementing best practices.",
-    technologies: ["React", "Node.js", "AWS", "TypeScript"],
-  },
-  {
-    type: "work",
-    title: "Full-Stack Developer",
-    company: "StartupXYZ",
-    period: "2020 - 2022",
-    description:
-      "Built and maintained multiple web applications. Collaborated with design team to implement responsive UIs.",
-    technologies: ["Vue.js", "Python", "PostgreSQL", "Docker"],
+      "Completed a hands-on web development course covering both frontend and backend. Built real-world projects and learned modern development workflows.",
+    technologies: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
   },
   {
     type: "education",
-    title: "Master of Computer Science",
-    company: "Stanford University",
-    period: "2018 - 2020",
+    title: "Web Design",
+    company: "Creative IT",
+    period: "Completed",
     description:
-      "Specialized in distributed systems and machine learning. Thesis on scalable microservices architecture.",
-    technologies: ["Research", "AI/ML", "Distributed Systems"],
-  },
-  {
-    type: "work",
-    title: "Junior Developer",
-    company: "WebAgency Co.",
-    period: "2018 - 2020",
-    description:
-      "Developed client websites and e-commerce platforms. Gained experience in agile methodologies.",
-    technologies: ["JavaScript", "PHP", "MySQL", "WordPress"],
+      "Learned the fundamentals of web design, including layout, responsive design, and building clean, user-friendly interfaces.",
+    technologies: ["HTML", "CSS", "Responsive Design", "UI Design"],
   },
   {
     type: "education",
-    title: "Bachelor of Computer Science",
-    company: "UC Berkeley",
-    period: "2014 - 2018",
+    title: "Master of Business Studies (MBS)",
+    company: "Govt. Gurudayal College (National University)",
+    period: "Completed",
     description:
-      "Strong foundation in algorithms, data structures, and software engineering principles.",
-    technologies: ["Computer Science", "Mathematics", "Problem Solving"],
+      "Completed postgraduate studies in business, building strong analytical, management, and communication skills.",
+    technologies: ["Business Studies", "Management", "Communication"],
+  },
+  {
+    type: "education",
+    title: "Bachelor of Business Studies (BBS)",
+    company: "Govt. Gurudayal College (National University)",
+    period: "Completed",
+    description:
+      "Completed undergraduate studies in business, building a strong foundation in management and business principles.",
+    technologies: ["Business Studies", "Management", "Teamwork"],
   },
 ];
 
@@ -157,16 +115,16 @@ export const projects = [
     title: "E-Commerce Platform",
     description:
       "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
-    image: "/images/p1.jpg",
+    image: "/images/p1.png",
     techStack: ["Next.js", "TypeScript", "Stripe", "MongoDB"],
-    demoUrl: "https://example.com",
+    demoUrl: "https://rent-nest-frontend-dusky.vercel.app/",
     githubUrl: "https://github.com",
   },
   {
     title: "Task Management App",
     description:
       "Collaborative project management tool with real-time updates, Kanban boards, and team analytics.",
-    image: "/images/p2.jpg",
+    image: "/images/p2.png",
     techStack: ["React", "Node.js", "Socket.io", "PostgreSQL"],
     demoUrl: "https://example.com",
     githubUrl: "https://github.com",
@@ -175,38 +133,12 @@ export const projects = [
     title: "AI Content Generator",
     description:
       "GPT-powered content creation platform for marketers with templates and workflow automation.",
-    image: "/images/p3.jpg",
+    image: "/images/p3.png",
     techStack: ["React", "Python", "OpenAI", "FastAPI"],
     demoUrl: "https://example.com",
     githubUrl: "https://github.com",
-  },
-  {
-    title: "Real Estate Platform",
-    description:
-      "Property listing platform with virtual tours, mortgage calculator, and agent booking system.",
-    image: "/images/p4.jpg",
-    techStack: ["Vue.js", "Node.js", "MongoDB", "Maps API"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  },
-  {
-    title: "Fitness Tracker",
-    description:
-      "Cross-platform mobile app for workout tracking, nutrition logging, and progress analytics.",
-    image: "/images/p5.jpg",
-    techStack: ["React Native", "Firebase", "Node.js", "Charts"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  },
-  {
-    title: "Learning Management System",
-    description:
-      "Educational platform with video streaming, quizzes, progress tracking, and certificates.",
-    image: "/images/p6.jpg",
-    techStack: ["Next.js", "Prisma", "AWS S3", "Stripe"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  },
+  }
+  
 ];
 
 export const skillCategories = [
