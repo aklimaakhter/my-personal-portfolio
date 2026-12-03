@@ -1,8 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ExternalLink } from 'lucide-react';
 import Image from 'next/image';
-// import { title } from 'process';
-import React from 'react'
 import { FaGithubAlt } from 'react-icons/fa6';
 
 type Props = {
@@ -12,9 +10,9 @@ type Props = {
     techStack: string[];
     demoUrl?: string;
     githubUrl?: string;
-    
+
 }
-const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl, asChild }: Props) => {
+const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl }: Props) => {
     return (
         <div className='group relative bg-white dark:bg-gray-800 shadow-md rounded-2xl overflow-hidden'>
             {/* Image container */}
@@ -42,24 +40,41 @@ const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl,
                     })}
                 </div>
                 {/* button */}
-                <div className='flex gap-3'>
+                
+                {/* <div className='flex gap-3'>
                     {demoUrl && (
-                        <Button asChild size={"sm"} className='flex-1 '>
-                            <a href={demoUrl} target='_blank' rel='noopener noreferrer'className='inline-flex items-center justify-center gap-2'>
-                                <ExternalLink className='w-4 h-4 mr-2' />
-                                Live Demo
-                            </a>
+                        <Button
+                            size="sm"
+                            nativeButton={false}
+                            className='flex-1'
+                            render={<a href={demoUrl} target='_blank' rel='noopener noreferrer' />}
+                        >
+                            <ExternalLink className='w-4 h-4 mr-2' />
+                            Live Demo
                         </Button>
                     )}
                     {githubUrl && (
-                        <Button asChild variant={"outline"} size={"sm"} className='flex-1'>
-                            <a href={githubUrl} target='_blank' rel='noopener noreferrer'className='inline-flex items-center justify-center gap-2'>
-                                <FaGithubAlt className='w-4 h-4 mr-2' />
-                                Github
-                            </a>
+                        <Button
+                            variant="outline"
+                            size="sm"
+                            nativeButton={false}
+                            className='flex-1'
+                            render={<a href={githubUrl} target='_blank' rel='noopener noreferrer' />}
+                        >
+                            <FaGithubAlt className='w-4 h-4 mr-2' />
+                            Github
                         </Button>
                     )}
-                </div>
+                </div> */}
+                <Button
+                            size="sm"
+                            nativeButton={false}
+                            className='flex-1'
+                            render={<a href={""} target='_blank' rel='noopener noreferrer' />}
+                        >
+                            <ExternalLink className='w-4 h-4 mr-2' />
+                            Details
+                        </Button>
             </div>
         </div>
     )

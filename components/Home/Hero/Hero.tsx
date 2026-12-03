@@ -11,18 +11,24 @@ const Hero = () => {
       {/* content */}
       <div className='relative z-10 text-center'>
         {/* sub title */}
-        <div className='sm:mb-6'>
+        <div data-aos="fade-up" className='sm:mb-6'>
           <span className='inline-flex items-center gap-2 px-4 rounded-full bg-white dark:bg-gray-600 text-sm text-muted-foreground dark:text-gray-200 mb-8'>
             <span className='w-2 h-2 rounded-full bg-green-500'></span>
             Available for opportunities
           </span>
         </div>
         {/* title */}
-        <h1 className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6'>
+        <h1 
+        data-aos="fade-up"
+        data-aos-delay="100"
+        className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6'>
           Hi, I'm <span className='text-purple-800 dark:text-yellow-300'>Aklima Akhter</span>
         </h1>
         {/* Typewrite effects */}
-        <div className='text-xl sm:text-2xl md:text-3xl text-black dark:text-white font-semibold mb-4 sm:mb-8 h-13'>
+        <div
+        data-aos="fade-up"
+        data-aos-delay="200"
+         className='text-xl sm:text-2xl md:text-3xl text-black dark:text-white font-semibold mb-4 sm:mb-8 h-13'>
           <TypeAnimation
             sequence={[
               "Full-Stack Web Developer", 2000,
@@ -35,10 +41,16 @@ const Hero = () => {
             className='font-mono'></TypeAnimation>
         </div>
         {/* description */}
-        <p className='text-lg text-muted-foreground dark:text-gray-200 max-w-2xl max-auto mb-10'>I build fast, responsive web apps, from clean interfaces to secure backend APIs.
+        <p 
+        data-aos="fade-up"
+        data-aos-delay="300"
+        className='text-lg text-muted-foreground dark:text-gray-200 max-w-2xl max-auto mb-10'>I build fast, responsive web apps, from clean interfaces to secure backend APIs.
         </p>
         {/* buttons */}
-        <div className='flex flex-col sm:flex-row gap-4 justify-center'>
+        <div
+        data-aos="fade-up"
+        data-aos-delay="400"
+         className='flex flex-col sm:flex-row gap-4 justify-center'>
           <Button
             size="lg"
             nativeButton={false}

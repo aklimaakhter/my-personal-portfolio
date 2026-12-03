@@ -113,7 +113,7 @@ export const footerSocialLinks = [
   { icon: FaGithub, href: "https://github.com", label: "GitHub" },
   { icon: FaLinkedin, href: "https://linkedin.com", label: "LinkedIn" },
   { icon: FaTwitter, href: "https://twitter.com", label: "Twitter" },
-  { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+  { icon: Mail, href: "mailto:aklima00191@gmail.com", label: "Email" },
 ];
 
 export const projects = [
@@ -123,7 +123,7 @@ export const projects = [
       "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
     image: "/images/p1.png",
     techStack: ["Next.js", "TypeScript", "Stripe", "MongoDB"],
-    demoUrl: "https://rent-nest-frontend-dusky.vercel.app/",
+    demoUrl: "https://rent-nest-frontend-dusky.vercel.app",
     githubUrl: "https://github.com",
   },
   {
