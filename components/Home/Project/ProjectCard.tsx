@@ -12,8 +12,9 @@ type Props = {
     techStack: string[];
     demoUrl?: string;
     githubUrl?: string;
+    
 }
-const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl }: Props) => {
+const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl, asChild }: Props) => {
     return (
         <div className='group relative bg-white dark:bg-gray-800 shadow-md rounded-2xl overflow-hidden'>
             {/* Image container */}
