@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from '@/components/ui/button';
-import { FolderOpen, Download } from "lucide-react";
+import {Download} from "lucide-react";
 /* eslint-disable react/no-unescaped-entities */
 import { TypeAnimation } from 'react-type-animation'
 
@@ -51,7 +51,7 @@ const Hero = () => {
         data-aos="fade-up"
         data-aos-delay="400"
          className='flex flex-col sm:flex-row gap-4 justify-center'>
-          <Button
+          {/* <Button
             size="lg"
             nativeButton={false}
             render={<a href="#projects" />}
@@ -59,12 +59,12 @@ const Hero = () => {
           >
             <FolderOpen className="w-5 h-5 mr-2" />
             View Projects
-          </Button>
+          </Button> */}
           <Button size="lg"
           nativeButton={false} 
           render={<a href="#projects" />} 
           className="w-fit mx-auto sm:mx-0">
-            <FolderOpen className="w-5 h-5 mr-2" />
+            <Download className="w-5 h-5 mr-2" />
             Download CV
           </Button>
         </div>
