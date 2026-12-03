@@ -217,8 +217,6 @@ export const skillCategories = [
       { name: "Next.js", icon: Globe },
       { name: "TypeScript", icon: Terminal },
       { name: "Tailwind CSS", icon: Palette },
-      { name: "React Native", icon: Smartphone },
-      { name: "Vue.js", icon: Layout },
     ],
   },
   {
@@ -226,10 +224,8 @@ export const skillCategories = [
     skills: [
       { name: "Node.js", icon: Server },
       { name: "Express", icon: Layers },
-      { name: "MongoDB", icon: Database },
       { name: "PostgreSQL", icon: Database },
-      { name: "GraphQL", icon: Cpu },
-      { name: "REST APIs", icon: Cloud },
+      { name: "Prisma", icon: Database },
     ],
   },
   {
@@ -237,10 +233,8 @@ export const skillCategories = [
     skills: [
       { name: "Git", icon: GitBranch },
       { name: "Docker", icon: Server },
-      { name: "AWS", icon: Cloud },
-      { name: "Linux", icon: Terminal },
-      { name: "Figma", icon: Palette },
-      { name: "CI/CD", icon: Cpu },
+      { name: "Vercel", icon: Cloud },
+      { name: "VS Code", icon: Code2 },
     ],
   },
 ];

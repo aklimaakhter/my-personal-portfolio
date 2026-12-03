@@ -2,7 +2,7 @@
 import SectionHeading from '@/components/Helper/SectionHeading'
 import { highlights, stats } from '@/public/data'
 import Image from 'next/image'
-import React from 'react'
+
 
 const About = () => {
     return (
