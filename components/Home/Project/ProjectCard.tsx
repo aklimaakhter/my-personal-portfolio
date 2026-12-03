@@ -40,8 +40,8 @@ const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl 
                     })}
                 </div>
                 {/* button */}
-                
-                {/* <div className='flex gap-3'>
+
+                <div className='flex gap-3'>
                     {demoUrl && (
                         <Button
                             size="sm"
@@ -65,16 +65,16 @@ const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl 
                             Github
                         </Button>
                     )}
-                </div> */}
-                <Button
-                            size="sm"
-                            nativeButton={false}
-                            className='flex-1'
-                            render={<a href={""} target='_blank' rel='noopener noreferrer' />}
-                        >
-                            <ExternalLink className='w-4 h-4 mr-2' />
-                            Details
-                        </Button>
+                </div>
+                {/* <Button
+                    size="sm"
+                    nativeButton={false}
+                    className='flex-1'
+                    render={<a href={""} target='_blank' rel='noopener noreferrer' />}
+                >
+                    <ExternalLink className='w-4 h-4 mr-2' />
+                    Details
+                </Button> */}
             </div>
         </div>
     )

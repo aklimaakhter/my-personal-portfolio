@@ -118,35 +118,33 @@ export const footerSocialLinks = [
 
 export const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "Rent Nest Website",
     description:
-      "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
+      "A full-stack house rental platform where tenants can browse and book listings, and landlords can post and manage properties, with secure payments and an admin dashboard.",
     image: "/images/p1.png",
-    techStack: ["Next.js", "TypeScript", "Stripe", "MongoDB"],
+    techStack: ["TypeScript", "Next.js", "Stripe", "Prisma", "PostgreSQL"],
     demoUrl: "https://rent-nest-frontend-dusky.vercel.app",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/aklimaakhter/rent-nest-frontend",
   },
   {
-    title: "Task Management App",
+    title: "Blood Donation & Emergency Platform",
     description:
-      "Collaborative project management tool with real-time updates, Kanban boards, and team analytics.",
+      "An emergency blood donation platform that connects donors with people in urgent need, with donor search by blood group and location, secure authentication, and fast request handling.",
     image: "/images/p2.png",
-    techStack: ["React", "Node.js", "Socket.io", "PostgreSQL"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
+    techStack: ["TypeScript", "Node.js","Next.js", "Stripe", "PostgreSQL", "Prisma"],
+    demoUrl: "https://blood-donation-emergency-platform-f.vercel.app",
+    githubUrl: "https://github.com/aklimaakhter/blood-donation-emergency-platform-frontend",
   },
   {
-    title: "AI Content Generator",
+    title: "Book Warehouse Management Website",
     description:
-      "GPT-powered content creation platform for marketers with templates and workflow automation.",
+      "An inventory management app for a book warehouse, where users can add, update, and delete books, track stock levels, and manage deliveries through a simple dashboard.",
     image: "/images/p3.png",
-    techStack: ["React", "Python", "OpenAI", "FastAPI"],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com",
-  }
-  
+    techStack: ["React", "Node.js", "MongoDB"],
+    demoUrl: "https://book-warehouse-management.web.app",
+    githubUrl: "https://github.com/aklimaakhter/book-warehouse-client-side11",
+  },
 ];
-
 export const skillCategories = [
   {
     title: "Frontend",
