@@ -1,9 +1,8 @@
 "use client";
 
 import { Button } from '@/components/ui/button';
-import { FolderOpen } from 'lucide-react';
+import { FolderOpen, Download } from "lucide-react";
 /* eslint-disable react/no-unescaped-entities */
-import React from 'react'
 import { TypeAnimation } from 'react-type-animation'
 
 const Hero = () => {
@@ -40,11 +39,19 @@ const Hero = () => {
         </p>
         {/* buttons */}
         <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-          <Button size="lg" render={<a href="#projects" />} className="w-fit mx-auto sm:mx-0">
+          <Button
+            size="lg"
+            nativeButton={false}
+            render={<a href="#projects" />}
+            className="w-fit mx-auto sm:mx-0"
+          >
             <FolderOpen className="w-5 h-5 mr-2" />
             View Projects
           </Button>
-          <Button size="lg" render={<a href="#projects" />} className="w-fit mx-auto sm:mx-0">
+          <Button size="lg"
+          nativeButton={false} 
+          render={<a href="#projects" />} 
+          className="w-fit mx-auto sm:mx-0">
             <FolderOpen className="w-5 h-5 mr-2" />
             Download CV
           </Button>
