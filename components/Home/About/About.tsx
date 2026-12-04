@@ -14,7 +14,7 @@ const About = () => {
                 <div className='relative'>
                     <div className='aspect-square rounded-2xl overflow-hidden p-2'>
                         <Image
-                            src={"/images/user.png"}
+                            src={"/images/user2.png"}
                             alt='profile'
                             width={700}
                             height={700}
