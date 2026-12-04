@@ -7,7 +7,7 @@ import { TypeAnimation } from 'react-type-animation'
 
 const Hero = () => {
   return (
-    <div className="relative py-36 flex items-center justify-center overflow-hidden ">
+    <div className="relative py-36 flex items-center justify-center overflow-hidden bg-[radial-gradient(circle_476px_at_54.8%_51.5%,rgba(168,229,253,0.9)_0%,transparent_70%)] dark:bg-[radial-gradient(circle_450px_at_50%_47%,rgba(160,60,130,0.6)_0%,transparent_75%)]">
       {/* content */}
       <div className='relative z-10 text-center'>
         {/* sub title */}

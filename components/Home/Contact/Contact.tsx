@@ -184,7 +184,7 @@ const Contact = () => {
     }, [status])
 
     return (
-        <div className='py-16 bg-white/40 dark:bg-gray-900/40 backdrop-blur-sm'>
+        <div className='py-16 '>
             <SectionHeading
                 title_1="Get In"
                 title_2="Touch"

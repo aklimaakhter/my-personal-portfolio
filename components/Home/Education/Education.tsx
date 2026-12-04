@@ -5,7 +5,7 @@ import React from 'react'
 
 const Education = () => {
     return (
-        <div className='py-16 bg-gray-100 dark:bg-gray-900'>
+        <div className='py-16 '>
             <SectionHeading
                 title_1="Experience &"
                 title_2="Education"
