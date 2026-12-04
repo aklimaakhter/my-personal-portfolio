@@ -1,5 +1,5 @@
 import SectionHeading from '@/components/Helper/SectionHeading'
-import { educations} from '@/public/data'
+import { educations } from '@/public/data'
 import { Briefcase, GraduationCap } from 'lucide-react'
 import React from 'react'
 
@@ -18,10 +18,12 @@ const Education = () => {
                 {educations.map((item, index) => {
                     return (
                         <div
+                            data-aos="zoom-in"
+                            data-aos-delay={index * 100}
+                            data-aos-offset="50"
                             key={index}
-                            className={`relative flex flex-col md:flex-row gap-8 mb-12 ${
-                                index % 2 === 0 ? 'md:flex-row-reverse' : ''
-                            }`}
+                            className={`relative flex flex-col md:flex-row gap-8 mb-12 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''
+                                }`}
                         >
                             {/* timeline node */}
                             <div className='absolute left-4 md:left-1/2 w-8 h-8 -translate-x-1/2 rounded-full bg-white border-2 border-blue-500 flex items-center justify-center z-10'>

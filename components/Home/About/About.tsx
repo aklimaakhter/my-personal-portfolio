@@ -6,12 +6,15 @@ import Image from 'next/image'
 
 const About = () => {
     return (
-        <div className='py-16 bg-gray-100 dark:bg-gray-900'>
+        <div className='py-16 '>
             {/* Section Heading */}
             <SectionHeading title_1='About' title_2='Me' description='Get to know the developer behind the code' />
             <div className='grid w-[80%] mx-auto lg:grid-cols-2 gap-12 items-center'>
                 {/* Image */}
-                <div className='relative'>
+                <div data-aos="fade-right"
+                    data-aos-delay="0"
+                    data-aos-anchor-placement="top-center"
+                    className='relative'>
                     <div className='aspect-square rounded-2xl overflow-hidden p-2'>
                         <Image
                             src={"/images/user2.png"}
@@ -23,7 +26,11 @@ const About = () => {
                     </div>
                 </div>
                 {/* Content */}
-                <div className='space-y-6'>
+                <div
+                    data-aos="fade-left"
+                    data-aos-delay="150"
+                    data-aos-anchor-placement="top-center"
+                    className='space-y-6'>
                     <h3 className='text-2xl font-semibold'>A passionate developer who loves to create</h3>
                     <p className='text-muted-foreground leading-relaxed'>I'm a full-stack web developer who builds fast, responsive web applications, from clean user interfaces to secure backend APIs. My journey started with curiosity about how websites work, and it has grown into a passion for creating seamless, user-focused digital experiences.</p>
                     <p className='text-muted-foreground leading-relaxed'>I have completed professional training in web development and web design, and I hold a BBS and MBS from National University. I believe in continuous learning and always stay updated with the latest technologies.</p>
@@ -48,9 +55,12 @@ const About = () => {
             {/* Stats */}
             <div className='mt-16 w-[80%] mx-auto'>
                 <div className='grid grid-cols-2 lg:grid-cols-4 gap-6'>
-                    {stats.map((stat) => {
+                    {stats.map((stat, index) => {
                         return (
                             <div
+                                data-aos="zoom-in"
+                                data-aos-delay={index * 100}
+                                data-aos-offset="top-center"
                                 key={stat.label}
                                 className='bg-white dark:bg-gray-800 shadow rounded-xl p-6 text-center'
                             >

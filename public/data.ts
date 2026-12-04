@@ -15,8 +15,9 @@ import {
   Server,
   Terminal,
 } from "lucide-react";
+import { BsWhatsapp } from "react-icons/bs";
 
-import { FaGithub, FaLinkedin, FaLinkedinIn, FaTwitter } from "react-icons/fa6";
+import { FaFacebook, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa6";
 
 export const stats = [
   { label: "Training Courses", value: "2" },
@@ -47,6 +48,7 @@ export const contactInfo = [
     value: "01913674638",
     href: "tel:+8801913674638",
   },
+  
   {
     icon: MapPin,
     label: "Location",
@@ -58,7 +60,7 @@ export const contactInfo = [
 export const socialLinks = [
   { icon: FaGithub, href: "https://github.com/aklimaakhter", label: "GitHub" },
   { icon: FaLinkedin, href: "https://www.linkedin.com/in/aklima-akhter-3b9b1a140/", label: "LinkedIn" },
-  { icon: FaTwitter, href: "https://twitter.com", label: "Twitter" },
+  { icon: FaFacebook, href: "https://www.facebook.com/aklima.akhter.3532/", label: "Facebook" },
 ];
 
 export const educations = [
@@ -112,7 +114,7 @@ export const educations = [
 export const footerSocialLinks = [
   { icon: FaGithub, href: "https://github.com/aklimaakhter", label: "GitHub" },
   { icon: FaLinkedin, href: "https://www.linkedin.com/in/aklima-akhter-3b9b1a140/", label: "LinkedIn" },
-  { icon: FaTwitter, href: "https://twitter.com", label: "Twitter" },
+  { icon: FaFacebook, href: "https://www.facebook.com/aklima.akhter.3532/", label: "Facebook" },
   { icon: Mail, href: "mailto:aklima00191@gmail.com", label: "Email" },
 ];
 

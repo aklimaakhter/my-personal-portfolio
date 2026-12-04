@@ -134,7 +134,7 @@
 
 'use client'
 /* eslint-disable react/no-unescaped-entities */
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import SectionHeading from '@/components/Helper/SectionHeading'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -177,9 +177,14 @@ const Contact = () => {
             setLoading(false)
         }
     }
+    useEffect(() => {
+        if (!status) return
+        const timer = setTimeout(() => setStatus(null), 5000)
+        return () => clearTimeout(timer)
+    }, [status])
 
     return (
-        <div className='py-16 bg-gray-100 dark:bg-gray-900'>
+        <div className='py-16 bg-white/40 dark:bg-gray-900/40 backdrop-blur-sm'>
             <SectionHeading
                 title_1="Get In"
                 title_2="Touch"
@@ -188,7 +193,10 @@ const Contact = () => {
             <div className='w-[80%] mx-auto'>
                 <div className='grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto'>
                     {/* contact info */}
-                    <div>
+                    <div
+                        data-aos="fade-right"
+                        data-aos-offset="50"
+                    >
                         <div className='space-y-8'>
                             <div>
                                 <h3 className='text-2xl font-semibold mb-4'>Let's talk</h3>
@@ -238,7 +246,11 @@ const Contact = () => {
                     </div>
 
                     {/* contact form */}
-                    <div>
+                    <div
+                        data-aos="fade-left"
+                        data-aos-delay="150"
+                        data-aos-offset="50"
+                    >
                         <form
                             onSubmit={handleSubmit}
                             className='bg-white dark:bg-gray-800 rounded-2xl p-8 space-y-6'

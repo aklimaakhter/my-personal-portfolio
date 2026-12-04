@@ -28,11 +28,17 @@ export default function RootLayout({
       className={`${font.className} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        {/* animated background */}
+        <div className="fixed inset-0 -z-10 overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-purple-50 dark:from-gray-950 dark:via-gray-900 dark:to-indigo-950">
+          <div className="blob blob-1 bg-blue-400 w-[420px] h-[420px] top-[-100px] left-[-100px]" />
+          <div className="blob blob-2 bg-purple-400 w-[480px] h-[480px] top-[30%] right-[-150px]" />
+          <div className="blob blob-3 bg-pink-300 w-[400px] h-[400px] bottom-[-120px] left-[30%]" />
+        </div>
         <Provider>
-          <ResponsiveNav/>
+          <ResponsiveNav />
           {children}
           <Footer></Footer>
-          <ScrollToTop/>
+          <ScrollToTop />
         </Provider>
       </body>
     </html>
