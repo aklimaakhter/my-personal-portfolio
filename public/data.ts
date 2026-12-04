@@ -66,7 +66,7 @@ export const socialLinks = [
 export const educations = [
   {
     type: "education",
-    title: "Advanced Full-Stack Web Development",
+    title: "Full-Stack Developer",
     company: "Programming Hero",
     period: "2026",
     description:
@@ -75,7 +75,7 @@ export const educations = [
   },
   {
     type: "education",
-    title: "Web Development (Frontend & Backend)",
+    title: "Junior Developer",
     company: "Programming Hero",
     period: "2022 - 2023",
     description:
