@@ -22,12 +22,12 @@ const MobileNav = ({ closeNav, showNav }: Props) => {
       {/* overlay */}
       <div
         onClick={closeNav}
-        className={`fixed inset-0 z-[1002] h-screen w-full bg-black/70 transition-transform duration-500 ${sidebarOpenClose}`}
+        className={`fixed inset-0 z-[1002] h-screen w-full  transition-transform duration-500 ${sidebarOpenClose}`}
       />
 
       {/* navlinks */}
       <div
-        className={`fixed z-[1050] flex h-full w-[80%] flex-col justify-center space-y-6 border-r border-green-500/20 bg-black text-white transition-transform duration-500 sm:w-[60%] ${sidebarOpenClose}`}
+        className={`fixed z-[1050] flex h-full w-[80%] flex-col justify-center space-y-6 border-r border-green-500/20  text-white transition-transform duration-500 sm:w-[60%] ${sidebarOpenClose}`}
       >
         {Navlinks.map((link, index) => {
           const id = getId(link.href);

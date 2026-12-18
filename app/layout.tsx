@@ -27,7 +27,7 @@ export default function RootLayout({
       lang="en" suppressHydrationWarning
   className={`${font.className} antialiased`}
     >
-      <body className="min-h-screen flex flex-col bg-black dark:bg-[#1f1530]">
+      <body className="min-h-screen flex flex-col  dark:bg-[#1f1530]">
         <Provider>
           <ResponsiveNav />
           {children}

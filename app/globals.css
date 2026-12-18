@@ -123,9 +123,13 @@
   * {
     @apply border-border outline-ring/50;
   }
-  body {
+  /* body {
     @apply bg-background text-foreground;
-  }
+  } */
+
+  body {
+  background: #000;
+}
   html {
     @apply font-sans;
   }

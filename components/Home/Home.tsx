@@ -4,10 +4,12 @@ import Project from './Project/Project'
 import Skills from './Skills/Skills'
 import Education from './Education/Education'
 import Contact from './Contact/Contact'
+import AnimatedBackground from '../Helper/AnimatedBackground'
 
 const Home = () => {
   return (
-    <div>
+    <div className="relative">
+      <AnimatedBackground />
       <section id="home"><Hero /></section>
       <section id="about"><About /></section>
       <section id="projects"><Project /></section>

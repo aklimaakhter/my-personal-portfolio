@@ -172,7 +172,7 @@ const Footer = () => {
     const elsewhere = footerSocialLinks.filter((s) => !s.href.startsWith('mailto:'))
 
     return (
-        <footer className='overflow-hidden border-t border-green-500/20 bg-black'>
+        <footer className='overflow-hidden border-t border-green-500/20 '>
             <div className='mx-auto w-[80%] pt-16'>
                 {/* top: logo + link columns */}
                 <div className='grid gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]'>

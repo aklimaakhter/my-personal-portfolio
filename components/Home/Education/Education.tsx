@@ -32,7 +32,7 @@ const Education = () => {
                             }`}
                         >
                             {/* timeline node */}
-                            <div className='absolute left-4 top-6 z-10 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border-2 border-green-400 bg-black md:left-1/2'>
+                            <div className='absolute left-4 top-6 z-10 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border-2 border-green-400  md:left-1/2'>
                                 {item.type === 'work' ? (
                                     <Briefcase className='h-4 w-4 text-green-400' />
                                 ) : (

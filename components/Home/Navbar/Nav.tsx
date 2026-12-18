@@ -4,7 +4,7 @@ import Link from "next/link";
 import Logo from "../../Helper/Logo";
 import { Navlinks } from "@/Constant/Constant";
 import { Download, MenuIcon } from "lucide-react";
-import ThemeToggler from "../../Helper/ThemeToggler";
+// import ThemeToggler from "../../Helper/ThemeToggler";
 import { useEffect, useState } from "react";
 import { getId, useActiveSection } from "@/components/hooks/useActiveSection";
 
@@ -73,7 +73,7 @@ const Nav = ({ openNav }: Props) => {
             Download CV
           </a>
 
-          <ThemeToggler />
+          {/* <ThemeToggler /> */}
 
           <MenuIcon
             onClick={openNav}
