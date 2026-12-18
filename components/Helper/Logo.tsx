@@ -1,15 +1,13 @@
-
-
 import { CodeSquareIcon } from "lucide-react";
 
 const Logo = () => {
   return (
     <div className="flex items-center space-x-2">
-      <div className="bg-blue-800 dark:bg-blue-400 w-10 h-10 rounded-lg flex items-center justify-center">
-        <CodeSquareIcon className="text-white w-6 h-6" />
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-green-500">
+        <CodeSquareIcon className="h-6 w-6 text-white" />
       </div>
-      <h1 className="sm:text-xl hidden sm:block md:text-2xl text-blue-800 dark:text-blue-400 font-bold">
-        <span className="text-violet-800 dark:text-violet-400 font-bold">A</span>klima.
+      <h1 className="hidden font-bold text-white sm:block sm:text-xl md:text-2xl">
+        <span className="text-green-400">A</span>klima<span className="text-green-400">.</span>
       </h1>
     </div>
   );

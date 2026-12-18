@@ -1,34 +1,48 @@
 "use client";
 
-import { Button } from '@/components/ui/button';
-import {Download} from "lucide-react";
 /* eslint-disable react/no-unescaped-entities */
+import { Button } from '@/components/ui/button';
+import { motion } from 'framer-motion';
+import { Download, FolderOpen } from "lucide-react";
 import { TypeAnimation } from 'react-type-animation'
+
+const fadeUp = (delay = 0) => ({
+  initial: { opacity: 0, y: 24 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.5, delay },
+})
 
 const Hero = () => {
   return (
-    <div className="relative py-36 flex items-center justify-center overflow-hidden bg-[radial-gradient(circle_476px_at_54.8%_51.5%,rgba(168,229,253,0.9)_0%,transparent_70%)] dark:bg-[radial-gradient(circle_450px_at_50%_47%,rgba(160,60,130,0.6)_0%,transparent_75%)]">
-      {/* content */}
-      <div className='relative z-10 text-center'>
-        {/* sub title */}
-        <div data-aos="fade-up" className='sm:mb-6'>
-          <span className='inline-flex items-center gap-2 px-4 rounded-full bg-white dark:bg-gray-600 text-sm text-muted-foreground dark:text-gray-200 mb-8'>
-            <span className='w-2 h-2 rounded-full bg-green-500'></span>
+    <section className="relative flex items-center justify-center overflow-hidden px-6 pb-8 pt-32 md:pb-10 md:pt-40">
+      {/* soft green glow */}
+      <div className="pointer-events-none absolute left-1/2 top-1/3 h-72 w-72 -translate-x-1/2 rounded-full bg-green-500/10 blur-3xl md:h-96 md:w-96" />
+
+      <div className='relative z-10 mx-auto max-w-4xl text-center'>
+        {/* badge */}
+        <motion.div {...fadeUp(0)} className='mb-8'>
+          <span className='inline-flex items-center gap-2 rounded-full border border-green-500/30 bg-green-500/10 px-4 py-1.5 text-sm text-green-300'>
+            <span className='relative flex h-2 w-2'>
+              <span className='absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75' />
+              <span className='relative inline-flex h-2 w-2 rounded-full bg-green-400' />
+            </span>
             Available for opportunities
           </span>
-        </div>
+        </motion.div>
+
         {/* title */}
-        <h1 
-        data-aos="fade-up"
-        data-aos-delay="100"
-        className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6'>
-          Hi, I'm <span className='text-purple-800 dark:text-yellow-300'>Aklima Akhter</span>
-        </h1>
-        {/* Typewrite effects */}
-        <div
-        data-aos="fade-up"
-        data-aos-delay="200"
-         className='text-xl sm:text-2xl md:text-3xl text-black dark:text-white font-semibold mb-4 sm:mb-8 h-13'>
+        <motion.h1
+          {...fadeUp(0.1)}
+          className='mb-6 text-4xl font-bold text-white sm:text-5xl md:text-6xl lg:text-7xl'
+        >
+          Hi, I'm <span className='text-green-400'>Aklima Akhter</span>
+        </motion.h1>
+
+        {/* typewriter */}
+        <motion.div
+          {...fadeUp(0.2)}
+          className='mb-6 min-h-[2.5rem] text-xl font-semibold text-gray-100 sm:text-2xl md:text-3xl'
+        >
           <TypeAnimation
             sequence={[
               "Full-Stack Web Developer", 2000,
@@ -38,38 +52,45 @@ const Hero = () => {
             wrapper='span'
             speed={50}
             repeat={Infinity}
-            className='font-mono'></TypeAnimation>
-        </div>
+            className='font-mono'
+          />
+        </motion.div>
+
         {/* description */}
-        <p 
-        data-aos="fade-up"
-        data-aos-delay="300"
-        className='text-lg text-muted-foreground dark:text-gray-200 max-w-2xl max-auto mb-10'>I build fast, responsive web apps, from clean interfaces to secure backend APIs.
-        </p>
+        <motion.p
+          {...fadeUp(0.3)}
+          className='mx-auto mb-10 max-w-2xl text-base text-gray-400 md:text-lg'
+        >
+          I build fast, responsive web apps, from clean interfaces to secure backend APIs.
+        </motion.p>
+
         {/* buttons */}
-        <div
-        data-aos="fade-up"
-        data-aos-delay="400"
-         className='flex flex-col sm:flex-row gap-4 justify-center'>
-          {/* <Button
+        <motion.div
+          {...fadeUp(0.4)}
+          className='flex flex-col items-center justify-center gap-4 sm:flex-row'
+        >
+          <Button
             size="lg"
             nativeButton={false}
-            render={<a href="#projects" />}
-            className="w-fit mx-auto sm:mx-0"
+            render={<a href="/Aklima-Akhter-CV.pdf" download />}
+            className="w-fit bg-green-600 text-white hover:bg-green-500"
           >
-            <FolderOpen className="w-5 h-5 mr-2" />
-            View Projects
-          </Button> */}
-          <Button size="lg"
-          nativeButton={false} 
-          render={<a href="#projects" />} 
-          className="w-fit mx-auto sm:mx-0">
-            <Download className="w-5 h-5 mr-2" />
+            <Download className="mr-2 h-5 w-5" />
             Download CV
           </Button>
-        </div>
+          <Button
+            size="lg"
+            variant="outline"
+            nativeButton={false}
+            render={<a href="#projects" />}
+            className="w-fit border-green-500/40 bg-transparent text-green-400 hover:bg-green-500/10 hover:text-green-300"
+          >
+            <FolderOpen className="mr-2 h-5 w-5" />
+            View Projects
+          </Button>
+        </motion.div>
       </div>
-    </div>
+    </section>
   )
 }
 

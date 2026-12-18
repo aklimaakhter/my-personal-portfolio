@@ -1,140 +1,7 @@
-// /* eslint-disable react/no-unescaped-entities */
-// import SectionHeading from '@/components/Helper/SectionHeading'
-// import { Button } from '@/components/ui/button'
-// import { Input } from '@/components/ui/input'
-// import { Textarea } from '@/components/ui/textarea'
-// import { contactInfo, socialLinks } from '@/public/data'
-// import { Send } from 'lucide-react'
-
-
-
-// const Contact = () => {
-//     return (
-//         <div className='py-16 bg-gray-100 dark:bg-gray-900'>
-//             <SectionHeading
-//                 title_1="Get In"
-//                 title_2="Touch"
-//                 description="Have a project in mind or just want to say hi? I'd love to hear from you."
-//             />
-//             <div className='w-[80%] mx-auto'>
-//                 <div className='grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto'>
-//                     {/* contact info */}
-//                     <div>
-//                         <div className='space-y-8'>
-//                             <div>
-//                                 <h3 className='text-2xl font-semibold mb-4'>Let's talk</h3>
-//                                 <p className='text-muted-foreground'>
-//                                     I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
-//                                 </p>
-//                             </div>
-//                             <div className='space-y-4'>
-//                                 {contactInfo.map((item) => {
-//                                     return <a href={item.href} key={item.label} target='_blank' className='flex items-center gap-4 p-4 bg-white dark:bg-gray-800 shadow-md rounded-xl hover:scale-105 transition-all duration-300 group'>
-//                                         <div className='w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center group-hover:bg-blue-600/20 transition-colors'>
-//                                             <item.icon className='w-5 h-5 text-blue-500 dark:text-white' />
-//                                         </div>
-//                                         <div>
-//                                             <p className='text-sm text-muted-foreground'>
-//                                                 {item.label}
-//                                             </p>
-//                                             <p className='font-medium'>
-//                                                 {item.value}
-//                                             </p>
-//                                         </div>
-//                                     </a>
-//                                 })}
-//                             </div>
-//                             {/* social icons */}
-//                             <div>
-//                                 <h4 className='text-lg font-medium mb-4'>Follow Me</h4>
-//                                 <div className='flex gap-3'>
-//                                     {socialLinks.map((link)=>{
-//                                         return(
-//                                             <a 
-//                                             href={link.href}
-//                                             key={link.label}
-//                                             target='_blank'
-//                                             className='w-12 h-12 rounded-xl bg-white dark:bg-gray-800 flex items-center justify-center text-muted-foreground hover:text-blue-500 transition-colors'
-//                                             >
-//                                                 <link.icon className='w-5 h-5'/>
-//                                             </a>
-//                                         )
-//                                     })}
-//                                 </div>
-//                             </div>
-//                         </div>
-//                     </div>
-//                     {/* contact form */}
-//                     <div>
-//                         <form className='bg-white dark:bg-gray-800 rounded-2xl p-8 space-y-6'>
-//                             <div className='grid sm:grid-cols-2 gap-4'>
-//                                 <div className='space-y-2'>
-//                                 <label htmlFor='name' className='text-sm font-medium'>
-//                                     Name
-//                                 </label>
-//                                 <Input 
-//                                 id='name'
-//                                 name='name'
-//                                 placeholder='John Smith'
-//                                 required
-//                                 className='bg-gray-100'/>
-//                             </div>
-//                             <div className='space-y-2'>
-//                                 <label htmlFor='email' className='text-sm font-medium'>
-//                                     Email
-//                                 </label>
-//                                 <Input 
-//                                 id='email'
-//                                 name='email'
-//                                 placeholder='john@xample.com'
-//                                 required
-//                                 className='bg-gray-100'/>
-//                             </div>
-//                             </div>
-//                             <div className='space-y-2'>
-//                                 <label htmlFor='subject' className='text-sm font-medium'>
-//                                     Subject
-//                                 </label>
-//                                 <Input
-//                                 id='subject'
-//                                 name='subject'
-//                                 placeholder='Project Inquery'
-//                                 required
-//                                 className='bg-gray-100'/>
-//                             </div>
-//                             <div className='space-y-2'>
-//                                 <label htmlFor='message' className='text-sm font-medium'>
-//                                     Subject
-//                                 </label>
-//                                 <Textarea
-//                                 id='message'
-//                                 name='message'
-//                                 placeholder='Tell me about project...'
-//                                 rows={5}
-//                                 required
-//                                 className='bg-gray-100 h-40'/>
-//                             </div>
-//                             <Button 
-//                             type='submit'
-//                             size={'lg'}
-//                             className='w-full cursor-pointer'>
-//                                 <Send className='w-4 h-4 mr-2'/>
-//                                 Send Message
-//                             </Button>
-//                         </form>
-//                     </div>
-//                 </div>
-//             </div>
-//         </div>
-//     )
-// }
-
-// export default Contact
-
-
 'use client'
 /* eslint-disable react/no-unescaped-entities */
 import { useEffect, useState } from 'react'
+import { motion } from 'framer-motion'
 import SectionHeading from '@/components/Helper/SectionHeading'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -143,6 +10,9 @@ import { contactInfo, socialLinks } from '@/public/data'
 import { Send } from 'lucide-react'
 
 const ACCESS_KEY = 'c8f655be-53f2-4360-ba4e-89421dbfec6a'
+
+const inputStyle =
+    'border-green-500/20 bg-white/5 text-white placeholder:text-gray-500 focus-visible:border-green-400 focus-visible:ring-green-500/30'
 
 const Contact = () => {
     const [loading, setLoading] = useState(false)
@@ -177,6 +47,7 @@ const Contact = () => {
             setLoading(false)
         }
     }
+
     useEffect(() => {
         if (!status) return
         const timer = setTimeout(() => setStatus(null), 5000)
@@ -184,121 +55,104 @@ const Contact = () => {
     }, [status])
 
     return (
-        <div className='py-16 '>
+        <div className='py-12 md:py-16'>
             <SectionHeading
                 title_1="Get In"
                 title_2="Touch"
                 description="Have a project in mind or just want to say hi? I'd love to hear from you."
             />
-            <div className='w-[80%] mx-auto'>
-                <div className='grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto'>
+            <div className='mx-auto w-[70%]'>
+                <div className='grid gap-12 lg:grid-cols-2'>
                     {/* contact info */}
-                    <div
-                        data-aos="fade-right"
-                        data-aos-offset="50"
+                    <motion.div
+                        initial={{ opacity: 0, x: -24 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5 }}
                     >
                         <div className='space-y-8'>
                             <div>
-                                <h3 className='text-2xl font-semibold mb-4'>Let's talk</h3>
-                                <p className='text-muted-foreground'>
+                                <h3 className='mb-4 text-2xl font-semibold text-white'>Let's talk</h3>
+                                <p className='text-gray-400'>
                                     I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
                                 </p>
                             </div>
                             <div className='space-y-4'>
-                                {contactInfo.map((item) => {
-                                    return (
-                                        <a
-                                            href={item.href}
-                                            key={item.label}
-                                            target='_blank'
-                                            className='flex items-center gap-4 p-4 bg-white dark:bg-gray-800 shadow-md rounded-xl hover:scale-105 transition-all duration-300 group'
-                                        >
-                                            <div className='w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center group-hover:bg-blue-600/20 transition-colors'>
-                                                <item.icon className='w-5 h-5 text-blue-500 dark:text-white' />
-                                            </div>
-                                            <div>
-                                                <p className='text-sm text-muted-foreground'>{item.label}</p>
-                                                <p className='font-medium'>{item.value}</p>
-                                            </div>
-                                        </a>
-                                    )
-                                })}
+                                {contactInfo.map((item) => (
+                                    <a
+                                        href={item.href}
+                                        key={item.label}
+                                        target='_blank'
+                                        rel='noopener noreferrer'
+                                        className='group flex items-center gap-4 rounded-xl border border-green-500/20 bg-white/5 p-4 transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'
+                                    >
+                                        <div className='flex h-12 w-12 items-center justify-center rounded-lg bg-green-500/10 transition-colors group-hover:bg-green-500/20'>
+                                            <item.icon className='h-5 w-5 text-green-400' />
+                                        </div>
+                                        <div>
+                                            <p className='text-sm text-gray-400'>{item.label}</p>
+                                            <p className='font-medium text-white'>{item.value}</p>
+                                        </div>
+                                    </a>
+                                ))}
                             </div>
                             {/* social icons */}
                             <div>
-                                <h4 className='text-lg font-medium mb-4'>Follow Me</h4>
+                                <h4 className='mb-4 text-lg font-medium text-white'>Follow Me</h4>
                                 <div className='flex gap-3'>
-                                    {socialLinks.map((link) => {
-                                        return (
-                                            <a
-                                                href={link.href}
-                                                key={link.label}
-                                                target='_blank'
-                                                className='w-12 h-12 rounded-xl bg-white dark:bg-gray-800 flex items-center justify-center text-muted-foreground hover:text-blue-500 transition-colors'
-                                            >
-                                                <link.icon className='w-5 h-5' />
-                                            </a>
-                                        )
-                                    })}
+                                    {socialLinks.map((link) => (
+                                        <a
+                                            href={link.href}
+                                            key={link.label}
+                                            target='_blank'
+                                            rel='noopener noreferrer'
+                                            aria-label={link.label}
+                                            className='flex h-12 w-12 items-center justify-center rounded-xl border border-green-500/20 bg-white/5 text-green-400 transition-colors hover:border-green-400 hover:bg-green-500/10'
+                                        >
+                                            <link.icon className='h-5 w-5' />
+                                        </a>
+                                    ))}
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </motion.div>
 
                     {/* contact form */}
-                    <div
-                        data-aos="fade-left"
-                        data-aos-delay="150"
-                        data-aos-offset="50"
+                    <motion.div
+                        initial={{ opacity: 0, x: 24 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5, delay: 0.15 }}
                     >
                         <form
                             onSubmit={handleSubmit}
-                            className='bg-white dark:bg-gray-800 rounded-2xl p-8 space-y-6'
+                            className='space-y-6 rounded-2xl border border-green-500/20 bg-white/5 p-8'
                         >
                             {/* spam protection (hidden) */}
                             <input type='checkbox' name='botcheck' className='hidden' tabIndex={-1} autoComplete='off' />
 
-                            <div className='grid sm:grid-cols-2 gap-4'>
+                            <div className='grid gap-4 sm:grid-cols-2'>
                                 <div className='space-y-2'>
-                                    <label htmlFor='name' className='text-sm font-medium'>
+                                    <label htmlFor='name' className='text-sm font-medium text-gray-200'>
                                         Name
                                     </label>
-                                    <Input
-                                        id='name'
-                                        name='name'
-                                        placeholder='John Smith'
-                                        required
-                                        className='bg-gray-100 dark:bg-gray-700'
-                                    />
+                                    <Input id='name' name='name' placeholder='John Smith' required className={inputStyle} />
                                 </div>
                                 <div className='space-y-2'>
-                                    <label htmlFor='email' className='text-sm font-medium'>
+                                    <label htmlFor='email' className='text-sm font-medium text-gray-200'>
                                         Email
                                     </label>
-                                    <Input
-                                        id='email'
-                                        name='email'
-                                        type='email'
-                                        placeholder='john@example.com'
-                                        required
-                                        className='bg-gray-100 dark:bg-gray-700'
-                                    />
+                                    <Input id='email' name='email' type='email' placeholder='john@example.com' required className={inputStyle} />
                                 </div>
                             </div>
                             <div className='space-y-2'>
-                                <label htmlFor='subject' className='text-sm font-medium'>
+                                <label htmlFor='subject' className='text-sm font-medium text-gray-200'>
                                     Subject
                                 </label>
-                                <Input
-                                    id='subject'
-                                    name='subject'
-                                    placeholder='Project Inquiry'
-                                    required
-                                    className='bg-gray-100 dark:bg-gray-700'
-                                />
+                                <Input id='subject' name='subject' placeholder='Project Inquiry' required className={inputStyle} />
                             </div>
                             <div className='space-y-2'>
-                                <label htmlFor='message' className='text-sm font-medium'>
+                                <label htmlFor='message' className='text-sm font-medium text-gray-200'>
                                     Message
                                 </label>
                                 <Textarea
@@ -307,16 +161,16 @@ const Contact = () => {
                                     placeholder='Tell me about your project...'
                                     rows={5}
                                     required
-                                    className='bg-gray-100 dark:bg-gray-700 h-40'
+                                    className={`${inputStyle} h-40`}
                                 />
                             </div>
                             <Button
                                 type='submit'
                                 size={'lg'}
                                 disabled={loading}
-                                className='w-full cursor-pointer'
+                                className='w-full cursor-pointer bg-green-600 text-white hover:bg-green-500'
                             >
-                                <Send className='w-4 h-4 mr-2' />
+                                <Send className='mr-2 h-4 w-4' />
                                 {loading ? 'Sending...' : 'Send Message'}
                             </Button>
 
@@ -324,15 +178,15 @@ const Contact = () => {
                                 <p
                                     className={
                                         status.type === 'success'
-                                            ? 'text-sm text-green-600'
-                                            : 'text-sm text-red-600'
+                                            ? 'text-sm text-green-400'
+                                            : 'text-sm text-red-400'
                                     }
                                 >
                                     {status.text}
                                 </p>
                             )}
                         </form>
-                    </div>
+                    </motion.div>
                 </div>
             </div>
         </div>

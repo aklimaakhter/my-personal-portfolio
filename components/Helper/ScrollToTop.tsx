@@ -1,7 +1,7 @@
 "use client"
 
 import { ArrowUp } from 'lucide-react';
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const ScrollToTop = () => {
     const[isVisible, setIsVisible]=useState(false);

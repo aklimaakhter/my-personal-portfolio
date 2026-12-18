@@ -1,23 +1,20 @@
 import {
   Briefcase,
-  Cloud,
-  Code2,
   Coffee,
-  Database,
-  GitBranch,
-  Globe,
   GraduationCap,
-  Layers,
   Mail,
   MapPin,
-  Palette,
   Phone,
-  Server,
-  Terminal,
 } from "lucide-react";
-import { BsWhatsapp } from "react-icons/bs";
+import { FaFacebook, FaLinkedin} from "react-icons/fa6";
+import { FaReact, FaNodeJs, FaGitAlt, FaDocker, FaGithub } from "react-icons/fa";
+import {
+  SiNextdotjs, SiTypescript, SiTailwindcss, SiExpress, SiPostgresql,
+  SiPrisma, SiMongodb, SiFirebase, SiJsonwebtokens, SiVercel,
+} from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 
-import { FaFacebook, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa6";
+const NEUTRAL = "#4ade80";
 
 export const stats = [
   { label: "Training Courses", value: "2" },
@@ -147,32 +144,30 @@ export const projects = [
     githubUrl: "https://github.com/aklimaakhter/book-warehouse-client-side11",
   },
 ];
-export const skillCategories = [
-  {
-    title: "Frontend",
-    skills: [
-      { name: "React", icon: Code2 },
-      { name: "Next.js", icon: Globe },
-      { name: "TypeScript", icon: Terminal },
-      { name: "Tailwind CSS", icon: Palette },
-    ],
-  },
-  {
-    title: "Backend",
-    skills: [
-      { name: "Node.js", icon: Server },
-      { name: "Express", icon: Layers },
-      { name: "PostgreSQL", icon: Database },
-      { name: "Prisma", icon: Database },
-    ],
-  },
-  {
-    title: "Tools & Others",
-    skills: [
-      { name: "Git", icon: GitBranch },
-      { name: "Docker", icon: Server },
-      { name: "Vercel", icon: Cloud },
-      { name: "VS Code", icon: Code2 },
-    ],
-  },
+
+export const skills = [
+  { title: "Frontend", items: [
+    { name: "React", icon: FaReact, color: "#61dafb" },
+    { name: "Next.js", icon: SiNextdotjs, color: NEUTRAL },
+    { name: "TypeScript", icon: SiTypescript, color: "#3b82f6" },
+    { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38bdf8" },
+  ]},
+  { title: "Backend", items: [
+    { name: "Node.js", icon: FaNodeJs, color: "#68a063" },
+    { name: "Express", icon: SiExpress, color: NEUTRAL },
+    { name: "PostgreSQL", icon: SiPostgresql, color: "#5b9bd5" },
+    { name: "Prisma", icon: SiPrisma, color: "#2dd4bf" },
+  ]},
+  { title: "Database and auth", items: [
+    { name: "MongoDB", icon: SiMongodb, color: "#47a248" },
+    { name: "Firebase", icon: SiFirebase, color: "#ffca28" },
+    { name: "JWT", icon: SiJsonwebtokens, color: "#f472b6" },
+    { name: "Vercel", icon: SiVercel, color: NEUTRAL },
+  ]},
+  { title: "Tools", items: [
+    { name: "Git", icon: FaGitAlt, color: "#f05032" },
+    { name: "GitHub", icon: FaGithub, color: NEUTRAL },
+    { name: "Docker", icon: FaDocker, color: "#2496ed" },
+    { name: "VS Code", icon: VscVscode, color: "#38a3f5" },
+  ]},
 ];

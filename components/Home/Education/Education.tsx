@@ -1,57 +1,67 @@
+"use client";
 import SectionHeading from '@/components/Helper/SectionHeading'
 import { educations } from '@/public/data'
+import { motion } from 'framer-motion'
 import { Briefcase, GraduationCap } from 'lucide-react'
 import React from 'react'
 
 const Education = () => {
     return (
-        <div className='py-16 '>
+        <div className='py-12 md:py-16'>
             <SectionHeading
                 title_1="Experience &"
                 title_2="Education"
                 description="My professional journey and academic background"
             />
-            <div className='relative px-6 max-w-4xl mx-auto'>
+
+            <div className='relative mx-auto w-[80%] max-w-5xl'>
                 {/* timeline line */}
-                <div className='absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-linear-to-b from-blue-400 to-blue-900 md:translate-x-px'></div>
+                <div className='absolute bottom-0 left-4 top-0 w-px bg-gradient-to-b from-green-400 to-green-900 md:left-1/2 md:-translate-x-1/2' />
 
                 {educations.map((item, index) => {
+                    const isLeft = index % 2 === 1
                     return (
-                        <div
-                            data-aos="zoom-in"
-                            data-aos-delay={index * 100}
-                            data-aos-offset="50"
+                        <motion.div
                             key={index}
-                            className={`relative flex flex-col md:flex-row gap-8 mb-12 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''
-                                }`}
+                            initial={{ opacity: 0, y: 24 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.5, delay: index * 0.08 }}
+                            className={`relative mb-10 flex last:mb-0 md:items-start ${
+                                isLeft ? 'md:justify-start' : 'md:justify-end'
+                            }`}
                         >
                             {/* timeline node */}
-                            <div className='absolute left-4 md:left-1/2 w-8 h-8 -translate-x-1/2 rounded-full bg-white border-2 border-blue-500 flex items-center justify-center z-10'>
+                            <div className='absolute left-4 top-6 z-10 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border-2 border-green-400 bg-black md:left-1/2'>
                                 {item.type === 'work' ? (
-                                    <Briefcase className='w-4 h-4 text-blue-500' />
+                                    <Briefcase className='h-4 w-4 text-green-400' />
                                 ) : (
-                                    <GraduationCap className='w-4 h-4 text-blue-500' />
+                                    <GraduationCap className='h-4 w-4 text-green-400' />
                                 )}
                             </div>
 
-                            {/* content */}
-                            <div className='ml-16 md:ml-0 md:w-[calc(50%-2rem)]'>
-                                <div className='bg-white dark:bg-gray-800 shadow-md rounded-xl p-6 hover:scale-105 transition-all duration-300'>
-                                    <div className='flex items-center gap-2 text-sm text-blue-500 mb-2'>
-                                        <span className='px-3 py-1 rounded-full bg-blue-600/10 font-medium'>
-                                            {item.period}
-                                        </span>
-                                    </div>
-                                    <h3 className='text-xl font-semibold mb-1'>{item.title}</h3>
-                                    <p className='text-muted-foreground text-sm mb-3'>{item.company}</p>
-                                    <p className='text-muted-foreground text-sm mb-4'>{item.description}</p>
+                            {/* card */}
+                            <div className='ml-12 w-full md:ml-0 md:w-[calc(50%-2.5rem)]'>
+                                <div className='rounded-2xl border border-green-500/20 bg-white/5 p-6 transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'>
+                                    <span className='inline-block rounded-full bg-green-500/10 px-3 py-1 text-sm font-medium text-green-400'>
+                                        {item.period}
+                                    </span>
+                                    <h3 className='mb-1 mt-3 text-xl font-semibold text-white'>
+                                        {item.title}
+                                    </h3>
+                                    <p className='mb-3 text-sm font-medium text-green-400/80'>
+                                        {item.company}
+                                    </p>
+                                    <p className='mb-4 text-sm leading-relaxed text-gray-400'>
+                                        {item.description}
+                                    </p>
 
                                     {/* technology tags */}
                                     <div className='flex flex-wrap gap-2'>
                                         {item.technologies.map((tech) => (
                                             <span
                                                 key={tech}
-                                                className='px-3 py-1 rounded-full bg-indigo-500 text-white text-xs font-semibold'
+                                                className='rounded-full border border-green-500/30 bg-green-500/10 px-3 py-1 text-xs font-medium text-green-400'
                                             >
                                                 {tech}
                                             </span>
@@ -59,8 +69,7 @@ const Education = () => {
                                     </div>
                                 </div>
                             </div>
-                            <div className='hidden md:block md:w-[calc(50%-2rem)]'></div>
-                        </div>
+                        </motion.div>
                     )
                 })}
             </div>

@@ -1,4 +1,6 @@
+"use client";
 import { Button } from '@/components/ui/button';
+import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import Image from 'next/image';
 import { FaGithubAlt } from 'react-icons/fa6';
@@ -10,46 +12,58 @@ type Props = {
     techStack: string[];
     demoUrl?: string;
     githubUrl?: string;
-
 }
+
 const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl }: Props) => {
     return (
-        <div className='group relative bg-white dark:bg-gray-800 shadow-md rounded-2xl overflow-hidden'>
-            {/* Image container */}
+        <motion.div
+            whileHover={{ y: -6 }}
+            transition={{ duration: 0.3 }}
+            className='group flex h-full flex-col overflow-hidden rounded-2xl border border-green-500/20 bg-white/5 transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'
+        >
+            {/* Image */}
             <div className='relative h-48 overflow-hidden'>
                 <Image
                     src={image}
                     alt={title}
-                    width={400}
+                    width={600}
                     height={400}
-                    className='w-full h-full object-cover'
+                    className='h-full w-full object-cover transition-transform duration-500 group-hover:scale-105'
                 />
+                <div className='absolute inset-0 bg-gradient-to-t from-black/60 to-transparent' />
             </div>
-            {/* main content */}
-            <div className='p-6'>
-                <h3 className='text-xl text-black dark:text-white font-semibold mb-2 group-hover:text-blue-500  transition-colors'>
+
+            {/* Content */}
+            <div className='flex flex-1 flex-col p-6'>
+                <h3 className='mb-2 text-xl font-semibold text-white transition-colors group-hover:text-green-400'>
                     {title}
                 </h3>
-                <p className='text-muted-foreground text-sm mb-4 line-clamp-2'>
+                <p className='mb-4 line-clamp-3 text-sm text-gray-400'>
                     {description}
                 </p>
-                {/* tech stats */}
-                <div className='flex flex-wrap gap-3 mb-6'>
-                    {techStack.map((tech) => {
-                        return <span key={tech} className='text-xs px-3 py-1 rounded-full bg-indigo-600 text-white font-medium'>{tech}</span>
-                    })}
-                </div>
-                {/* button */}
 
-                <div className='flex gap-3'>
+                {/* Tech stack */}
+                <div className='mb-6 flex flex-wrap gap-2'>
+                    {techStack.map((tech) => (
+                        <span
+                            key={tech}
+                            className='rounded-full border border-green-500/30 bg-green-500/10 px-3 py-1 text-xs font-medium text-green-400'
+                        >
+                            {tech}
+                        </span>
+                    ))}
+                </div>
+
+                {/* Buttons: mt-auto দিয়ে সব কার্ডে একই লাইনে */}
+                <div className='mt-auto flex gap-3'>
                     {demoUrl && (
                         <Button
                             size="sm"
                             nativeButton={false}
-                            className='flex-1'
+                            className='flex-1 bg-green-700 text-white hover:bg-green-500'
                             render={<a href={demoUrl} target='_blank' rel='noopener noreferrer' />}
                         >
-                            <ExternalLink className='w-4 h-4 mr-2' />
+                            <ExternalLink className='mr-2 h-4 w-4' />
                             Live Demo
                         </Button>
                     )}
@@ -58,25 +72,16 @@ const ProjectCard = ({ title, description, image, techStack, demoUrl, githubUrl 
                             variant="outline"
                             size="sm"
                             nativeButton={false}
-                            className='flex-1'
+                            className='flex-1 border-green-500/40 bg-transparent text-green-400 hover:bg-green-500/10 hover:text-green-300'
                             render={<a href={githubUrl} target='_blank' rel='noopener noreferrer' />}
                         >
-                            <FaGithubAlt className='w-4 h-4 mr-2' />
+                            <FaGithubAlt className='mr-2 h-4 w-4' />
                             Github
                         </Button>
                     )}
                 </div>
-                {/* <Button
-                    size="sm"
-                    nativeButton={false}
-                    className='flex-1'
-                    render={<a href={""} target='_blank' rel='noopener noreferrer' />}
-                >
-                    <ExternalLink className='w-4 h-4 mr-2' />
-                    Details
-                </Button> */}
             </div>
-        </div>
+        </motion.div>
     )
 }
 

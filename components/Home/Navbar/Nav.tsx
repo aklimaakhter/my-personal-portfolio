@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -7,60 +6,82 @@ import { Navlinks } from "@/Constant/Constant";
 import { Download, MenuIcon } from "lucide-react";
 import ThemeToggler from "../../Helper/ThemeToggler";
 import { useEffect, useState } from "react";
+import { getId, useActiveSection } from "@/components/hooks/useActiveSection";
+
 
 type Props = {
-  openNav: () => void
-}
+  openNav: () => void;
+};
 
-const Nav = ({openNav}:Props) => {
+const ids = Navlinks.map((l) => getId(l.href));
 
+const Nav = ({ openNav }: Props) => {
   const [navBg, setNavBg] = useState(false);
+  const [active, setActive] = useActiveSection(ids);
 
   useEffect(() => {
-    const handler = () => {
-      if (window.scrollY >= 90) setNavBg(true);
-      if (window.scrollY < 90) setNavBg(false);
-    }
-
+    const handler = () => setNavBg(window.scrollY >= 90);
+    handler();
     window.addEventListener("scroll", handler);
-    return () =>window.removeEventListener("scroll",handler)
-  }, [])
+    return () => window.removeEventListener("scroll", handler);
+  }, []);
 
-  
   return (
-    <div className={`transition-all ${navBg? "dark:bg-gray-800 bg-white shadow-md":"fixed"} duration-200 h-[12vh] fixed z-[100] w-full`}>
-      <div className="flex items-center h-full justify-between w-[90%] xl:w-[80%] mx-auto">
-        {/* LOGO */}
+    <header
+      className={`fixed top-0 z-[100] h-20 w-full transition-all duration-200 ${
+        navBg
+          ? "border-b border-green-500/20 bg-black/80 backdrop-blur-md"
+          : "border-b border-transparent bg-transparent"
+      }`}
+    >
+      <div className="mx-auto flex h-full w-[90%] items-center justify-between xl:w-[80%]">
         <Logo />
 
-        <div className="hidden lg:flex items-center space-x-10">
-          {Navlinks.map((link, index) => (
-            <Link
-              key={index}
-              href={link.href}
-              className="text-black dark:text-white hover:text-yellow-500 dark:hover:text-yellow-200 font-semibold transition-all duration-200"
-            >
-              {link.name}
-            </Link>
-          ))}
-        </div>
+        <nav className="hidden items-center gap-2 lg:flex">
+          {Navlinks.map((link, index) => {
+            const id = getId(link.href);
+            const isActive = active === id;
+            return (
+              <Link
+                key={index}
+                href={link.href}
+                onClick={() => setActive(id)}
+                className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200 ${
+                  isActive
+                    ? "bg-green-500/15 text-green-400"
+                    : "text-gray-300 hover:text-green-400"
+                }`}
+              >
+                {link.name}
+                <span
+                  className={`absolute bottom-0.5 left-1/2 h-0.5 -translate-x-1/2 rounded-full bg-green-400 transition-all duration-300 ${
+                    isActive ? "w-5" : "w-0"
+                  }`}
+                />
+              </Link>
+            );
+          })}
+        </nav>
+
         <div className="flex items-center space-x-4">
-          <a href="#" className="box-border relative z-20 inline-flex items-center justify-center w-auto px-6 sm:px-8 py-3 overflow-hidden font-bold text-white transition-all duration-300 bg-indigo-600 rounded-md cursor-pointer group ring-offset-2 ring-1 ring-indigo-300 ring-offset-indigo-200 hover:ring-offset-indigo-500 ease focus:outline-none">
-            <span className="relative z-20 flex items-center space-x-2 text-sm">
-              <Download className="w-4 h-4" />
-              <span>Download CV</span>
-            </span>
+          <a
+            href="/Aklima-Akhter-CV.pdf"
+            download
+            className="inline-flex items-center justify-center rounded-md bg-green-600 px-6 py-3 text-sm font-bold text-white transition-colors duration-300 hover:bg-green-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-300 sm:px-8"
+          >
+            <Download className="mr-2 h-4 w-4" />
+            Download CV
           </a>
 
-          {/* Theme Toggler */}
-          <ThemeToggler></ThemeToggler>
+          <ThemeToggler />
 
-          {/* Burger Menu */}
           <MenuIcon
-          onClick={openNav} className="w-8 h-8 cursor-pointer text-black dark:text-white lg:hidden" />
+            onClick={openNav}
+            className="h-8 w-8 cursor-pointer text-white lg:hidden"
+          />
         </div>
       </div>
-    </div>
+    </header>
   );
 };
 

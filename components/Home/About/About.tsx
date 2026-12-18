@@ -1,76 +1,88 @@
+"use client";
+
 /* eslint-disable react/no-unescaped-entities */
 import SectionHeading from '@/components/Helper/SectionHeading'
 import { highlights, stats } from '@/public/data'
 import Image from 'next/image'
-
+import { motion } from "framer-motion";
 
 const About = () => {
     return (
-        <div className='py-16 '>
+        <div className='pb-12 pt-4 md:pb-16 md:pt-6'>
             {/* Section Heading */}
             <SectionHeading title_1='About' title_2='Me' description='Get to know the developer behind the code' />
-            <div className='grid w-[80%] mx-auto lg:grid-cols-2 gap-12 items-center'>
+
+            <div className='mx-auto grid w-[80%] items-center gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]'>
                 {/* Image */}
-                <div data-aos="fade-right"
-                    data-aos-delay="0"
-                    data-aos-anchor-placement="top-center"
-                    className='relative'>
-                    <div className='aspect-square rounded-2xl overflow-hidden p-2'>
+                <motion.div
+                    initial={{ opacity: 0, x: -24 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5 }}
+                    className='w-full'
+                >
+                    <div className='overflow-hidden rounded-2xl border border-green-500/20 bg-white/5 p-2 transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'>
                         <Image
-                            src={"/images/user2.png"}
-                            alt='profile'
+                            src={"/images/user1.png"}
+                            alt='Aklima Akhter'
                             width={700}
                             height={700}
-                            className='w-full h-full object-center rounded-xl'
+                            className='aspect-[4/5] max-h-[520px] w-full rounded-xl object-cover object-top'
                         />
                     </div>
-                </div>
+                </motion.div>
+
                 {/* Content */}
-                <div
-                    data-aos="fade-left"
-                    data-aos-delay="150"
-                    data-aos-anchor-placement="top-center"
-                    className='space-y-6'>
-                    <h3 className='text-2xl font-semibold'>A passionate developer who loves to create</h3>
-                    <p className='text-muted-foreground leading-relaxed'>I'm a full-stack web developer who builds fast, responsive web applications, from clean user interfaces to secure backend APIs. My journey started with curiosity about how websites work, and it has grown into a passion for creating seamless, user-focused digital experiences.</p>
-                    <p className='text-muted-foreground leading-relaxed'>I have completed professional training in web development and web design, and I hold a BBS and MBS from National University. I believe in continuous learning and always stay updated with the latest technologies.</p>
+                <motion.div
+                    initial={{ opacity: 0, x: 24 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: 0.15 }}
+                    className='space-y-6'
+                >
+                    <h3 className='text-2xl font-semibold text-white md:text-3xl'>
+                        A passionate developer who loves to create
+                    </h3>
+                    <p className='leading-relaxed text-gray-300'>
+                        I'm a full-stack web developer who builds fast, responsive web applications, from clean user interfaces to secure backend APIs. My journey started with curiosity about how websites work, and it has grown into a passion for creating seamless, user-focused digital experiences.
+                    </p>
+                    <p className='leading-relaxed text-gray-300'>
+                        I have completed professional training in web development and web design, and I hold a BBS and MBS from National University. I believe in continuous learning and always stay updated with the latest technologies.
+                    </p>
+
                     {/* Highlights */}
-                    <div className='grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4'>
-                        {highlights.map((item) => {
-                            return (
-                                <div
-                                    key={item.text}
-                                    className='flex items-center gap-3 text-sm'
-                                >
-                                    <div className='w-8 h-8 rounded-lg bg-blue-500/10 flex items-center justify-center'>
-                                        <item.icon className='w-4 h-4 text-blue-500' />
-                                    </div>
-                                    <span className='text-muted-foreground'>{item.text}</span>
+                    <div className='grid grid-cols-1 gap-4 pt-4 sm:grid-cols-2'>
+                        {highlights.map((item) => (
+                            <div key={item.text} className='flex items-center gap-3 text-sm'>
+                                <div className='flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-green-500/10'>
+                                    <item.icon className='h-5 w-5 text-green-400' />
                                 </div>
-                            )
-                        })}
-                    </div>
-                </div>
-            </div>
-            {/* Stats */}
-            <div className='mt-16 w-[80%] mx-auto'>
-                <div className='grid grid-cols-2 lg:grid-cols-4 gap-6'>
-                    {stats.map((stat, index) => {
-                        return (
-                            <div
-                                data-aos="zoom-in"
-                                data-aos-delay={index * 100}
-                                data-aos-offset="top-center"
-                                key={stat.label}
-                                className='bg-white dark:bg-gray-800 shadow rounded-xl p-6 text-center'
-                            >
-                                <div className='text-3xl md:text-4xl font-bold text-purple-600 mb-2'>{stat.value}</div>
-                                <div className='text-sm text-muted-foreground'>
-                                    {stat.label}
-                                </div>
+                                <span className='text-gray-200'>{item.text}</span>
                             </div>
-                        )
-                    })}
+                        ))}
+                    </div>
+                </motion.div>
+            </div>
+
+            {/* Stats */}
+            <div className='mx-auto mt-16 w-[80%]'>
+                <div className='grid grid-cols-2 gap-6 lg:grid-cols-4'>
+                    {stats.map((stat, index) => (
+                        <motion.div
+                            key={stat.label}
+                            initial={{ opacity: 0, y: 24 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 0.5, delay: index * 0.08 }}
+                            whileHover={{ y: -6 }}
+                            className='rounded-xl border border-green-500/20 bg-white/5 p-6 text-center transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'
+                        >
+                            <div className='mb-2 text-3xl font-bold text-green-400 md:text-4xl'>
+                                {stat.value}
+                            </div>
+                            <div className='text-sm text-gray-200'>{stat.label}</div>
+                        </motion.div>
+                    ))}
                 </div>
             </div>
         </div>
