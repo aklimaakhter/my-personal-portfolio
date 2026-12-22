@@ -63,7 +63,7 @@ const Nav = ({ openNav }: Props) => {
         <div className="flex items-center space-x-4">
           
           <a
-            href="https://docs.google.com/document/d/1oa_1AnHaNCve2A_YjG_xc-YOXOc7DiWdjQq23pNx2FQ/edit?tab=t.0"
+            href="https"
             download
             className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-green-400/50 bg-green-400/10 px-5 py-2 text-sm font-semibold text-green-400 transition-colors hover:bg-green-400 hover:text-green-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
           >
