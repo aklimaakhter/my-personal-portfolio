@@ -4,6 +4,8 @@
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { Download, FolderOpen } from "lucide-react";
+import { FaGithub } from 'react-icons/fa6';
+import { GiThumbDown } from 'react-icons/gi';
 import { TypeAnimation } from 'react-type-animation'
 
 const fadeUp = (delay = 0) => ({
@@ -72,11 +74,11 @@ const Hero = () => {
           <Button
             size="lg"
             nativeButton={false}
-            render={<a href="https://docs.google.com/document/d/1oa_1AnHaNCve2A_YjG_xc-YOXOc7DiWdjQq23pNx2FQ/edit?tab=t.0" download />}
+            render={<a href="https://github.com/aklimaakhter" download />}
             className="w-fit bg-green-600 text-white hover:bg-green-500"
           >
-            <Download className="mr-2 h-5 w-5" />
-            Download CV
+            <FaGithub className="mr-2 h-5 w-5" />
+            Github
           </Button>
           <Button
             size="lg"

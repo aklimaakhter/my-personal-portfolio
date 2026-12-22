@@ -68,7 +68,7 @@ const Nav = ({ openNav }: Props) => {
             className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-green-400/50 bg-green-400/10 px-5 py-2 text-sm font-semibold text-green-400 transition-colors hover:bg-green-400 hover:text-green-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
           >
             {/* <Download className="size-4" /> */}
-            Download CV
+            Resume
           </a>
 
           {/* <ThemeToggler /> */}
