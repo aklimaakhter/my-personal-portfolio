@@ -64,14 +64,23 @@ const Nav = ({ openNav }: Props) => {
         </nav>
 
         <div className="flex items-center space-x-4">
-          <a
+          {/* <a
             href="/Aklima-Akhter-CV.pdf"
             download
             className="inline-flex items-center justify-center rounded-md bg-green-600 px-6 py-3 text-sm font-bold text-white transition-colors duration-300 hover:bg-green-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-green-300 sm:px-8"
           >
             <Download className="mr-2 h-4 w-4" />
             Download CV
-          </a>
+          </a> */}
+
+          <a
+  href="/Aklima-Akhter-CV.pdf"
+  download
+  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-green-400/50 bg-green-400/10 px-5 py-2 text-sm font-semibold text-green-400 transition-colors hover:bg-green-400 hover:text-green-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
+>
+  <Download className="size-4" />
+  Download CV
+</a>
 
           {/* <ThemeToggler /> */}
 
