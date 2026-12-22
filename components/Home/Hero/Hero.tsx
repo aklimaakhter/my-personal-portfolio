@@ -72,7 +72,7 @@ const Hero = () => {
           <Button
             size="lg"
             nativeButton={false}
-            render={<a href="/Aklima-Akhter-CV.pdf" download />}
+            render={<a href="https://docs.google.com/document/d/1oa_1AnHaNCve2A_YjG_xc-YOXOc7DiWdjQq23pNx2FQ/edit?tab=t.0" download />}
             className="w-fit bg-green-600 text-white hover:bg-green-500"
           >
             <Download className="mr-2 h-5 w-5" />
