@@ -12,7 +12,7 @@ import { Send } from 'lucide-react'
 const ACCESS_KEY = 'c8f655be-53f2-4360-ba4e-89421dbfec6a'
 
 const inputStyle =
-    'border-green-500/20 bg-white/5 text-white placeholder:text-gray-500 focus-visible:border-green-400 focus-visible:ring-green-500/30'
+    'border-teal-500/20 bg-white/5 text-white placeholder:text-gray-500 focus-visible:border-cyan-400 focus-visible:ring-teal-500/30'
 
 const Contact = () => {
     const [loading, setLoading] = useState(false)
@@ -61,7 +61,7 @@ const Contact = () => {
                 title_2="Touch"
                 description="Have a project in mind or just want to say hi? I'd love to hear from you."
             />
-            <div className='mx-auto w-[70%]'>
+            <div className='mx-auto w-[80%] lg:w-[70%]'>
                 <div className='grid gap-12 lg:grid-cols-2'>
                     {/* contact info */}
                     <motion.div
@@ -84,14 +84,14 @@ const Contact = () => {
                                         key={item.label}
                                         target='_blank'
                                         rel='noopener noreferrer'
-                                        className='group flex items-center gap-4 rounded-xl border border-green-500/20 bg-white/5 p-4 transition-colors hover:border-green-400 hover:shadow-lg hover:shadow-green-500/20'
+                                        className='group flex items-center gap-4 rounded-xl border border-teal-500/20 bg-white/5 p-4 transition-colors hover:border-cyan-400 hover:shadow-lg hover:shadow-teal-500/20'
                                     >
-                                        <div className='flex h-12 w-12 items-center justify-center rounded-lg bg-green-500/10 transition-colors group-hover:bg-green-500/20'>
-                                            <item.icon className='h-5 w-5 text-green-400' />
+                                        <div className='flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-teal-500/10 transition-colors group-hover:bg-teal-500/20'>
+                                            <item.icon className='h-5 w-5 text-cyan-400' />
                                         </div>
-                                        <div>
+                                        <div className='min-w-0'>
                                             <p className='text-sm text-gray-400'>{item.label}</p>
-                                            <p className='font-medium text-white'>{item.value}</p>
+                                            <p className='break-words font-medium text-white'>{item.value}</p>
                                         </div>
                                     </a>
                                 ))}
@@ -107,7 +107,7 @@ const Contact = () => {
                                             target='_blank'
                                             rel='noopener noreferrer'
                                             aria-label={link.label}
-                                            className='flex h-12 w-12 items-center justify-center rounded-xl border border-green-500/20 bg-white/5 text-green-400 transition-colors hover:border-green-400 hover:bg-green-500/10'
+                                            className='flex h-12 w-12 items-center justify-center rounded-xl border border-teal-500/20 bg-white/5 text-cyan-400 transition-colors hover:border-cyan-400 hover:bg-teal-500/10'
                                         >
                                             <link.icon className='h-5 w-5' />
                                         </a>
@@ -126,7 +126,7 @@ const Contact = () => {
                     >
                         <form
                             onSubmit={handleSubmit}
-                            className='space-y-6 rounded-2xl border border-green-500/20 bg-white/5 p-8'
+                            className='space-y-6 rounded-2xl border border-teal-500/20 bg-white/5 p-8'
                         >
                             {/* spam protection (hidden) */}
                             <input type='checkbox' name='botcheck' className='hidden' tabIndex={-1} autoComplete='off' />
@@ -168,7 +168,7 @@ const Contact = () => {
                                 type='submit'
                                 size={'lg'}
                                 disabled={loading}
-                                className='w-full cursor-pointer bg-green-600 text-white hover:bg-green-500'
+                                className='w-full cursor-pointer bg-teal-500 text-black hover:bg-cyan-400'
                             >
                                 <Send className='mr-2 h-4 w-4' />
                                 {loading ? 'Sending...' : 'Send Message'}
@@ -178,7 +178,7 @@ const Contact = () => {
                                 <p
                                     className={
                                         status.type === 'success'
-                                            ? 'text-sm text-green-400'
+                                            ? 'text-sm text-cyan-400'
                                             : 'text-sm text-red-400'
                                     }
                                 >

@@ -3,11 +3,9 @@
 import Link from "next/link";
 import Logo from "../../Helper/Logo";
 import { Navlinks } from "@/Constant/Constant";
-import { Download, MenuIcon } from "lucide-react";
-// import ThemeToggler from "../../Helper/ThemeToggler";
+import { MenuIcon } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getId, useActiveSection } from "@/components/hooks/useActiveSection";
-
 
 type Props = {
   openNav: () => void;
@@ -28,10 +26,11 @@ const Nav = ({ openNav }: Props) => {
 
   return (
     <header
-      className={`fixed top-0 z-[100] h-20 w-full transition-all duration-200 ${navBg
-          ? "border-b border-green-500/20 bg-black/80 backdrop-blur-md"
+      className={`fixed top-0 z-[100] h-20 w-full transition-all duration-200 ${
+        navBg
+          ? "border-b border-teal-500/20 bg-black/80 backdrop-blur-md"
           : "border-b border-transparent bg-transparent"
-        }`}
+      }`}
     >
       <div className="mx-auto flex h-full w-[90%] items-center justify-between xl:w-[80%]">
         <Logo />
@@ -45,15 +44,17 @@ const Nav = ({ openNav }: Props) => {
                 key={index}
                 href={link.href}
                 onClick={() => setActive(id)}
-                className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200 ${isActive
-                    ? "bg-green-500/15 text-green-400"
-                    : "text-gray-300 hover:text-green-400"
-                  }`}
+                className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200 ${
+                  isActive
+                    ? "bg-teal-500/15 text-cyan-400"
+                    : "text-gray-300 hover:text-cyan-400"
+                }`}
               >
                 {link.name}
                 <span
-                  className={`absolute bottom-0.5 left-1/2 h-0.5 -translate-x-1/2 rounded-full bg-green-400 transition-all duration-300 ${isActive ? "w-5" : "w-0"
-                    }`}
+                  className={`absolute bottom-0.5 left-1/2 h-0.5 -translate-x-1/2 rounded-full bg-cyan-400 transition-all duration-300 ${
+                    isActive ? "w-5" : "w-0"
+                  }`}
                 />
               </Link>
             );
@@ -61,17 +62,13 @@ const Nav = ({ openNav }: Props) => {
         </nav>
 
         <div className="flex items-center space-x-4">
-          
           <a
-            href="https"
+            href="/resume.pdf"
             download
-            className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-green-400/50 bg-green-400/10 px-5 py-2 text-sm font-semibold text-green-400 transition-colors hover:bg-green-400 hover:text-green-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
+            className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-teal-400/50 bg-teal-400/10 px-5 py-2 text-sm font-semibold text-cyan-400 transition-colors hover:bg-teal-400 hover:text-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
           >
-            {/* <Download className="size-4" /> */}
             Resume
           </a>
-
-          {/* <ThemeToggler /> */}
 
           <MenuIcon
             onClick={openNav}

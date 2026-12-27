@@ -1,23 +1,23 @@
 "use client";
 
+import SectionHeading from "@/components/Helper/SectionHeading";
 import { skills } from "@/public/data";
 import { motion } from "framer-motion";
 import type { CSSProperties } from "react";
 
 export default function Skills() {
   return (
-    <section className=" py-12 md:py-16">
-      <h2 className="text-center text-3xl font-bold text-white">
-        Technical <span className="text-green-400">Skills</span>
-      </h2>
-      <p className="mt-2 text-center text-sm text-gray-400">
-        Technologies I&apos;ve been working with recently
-      </p>
+    <section className="py-12 md:py-16">
+      <SectionHeading
+        title_1="Technical"
+        title_2="Skills"
+        description="Technologies I've been working with recently"
+      />
 
-      <div className="mx-auto mt-10 w-[80%] space-y-8">
+      <div className="mx-auto w-[80%] space-y-8">
         {skills.map((group) => (
           <div key={group.title}>
-            <h3 className="mb-4 flex items-center gap-2 text-lg font-semibold text-green-400">
+            <h3 className="mb-4 flex items-center gap-2 text-lg font-semibold text-cyan-400">
               {group.title}
             </h3>
 
@@ -31,16 +31,13 @@ export default function Skills() {
                   transition={{ duration: 0.5, delay: i * 0.08 }}
                   whileHover={{ y: -6 }}
                   style={{ "--icon-color": s.color } as CSSProperties}
-                  className="group flex flex-col items-center gap-3 rounded-xl border border-green-500/20
-                    bg-white/5 p-6 transition-colors hover:border-green-400
-                    hover:shadow-lg hover:shadow-green-500/20"
+                  className="group flex flex-col items-center gap-3 rounded-xl border border-teal-500/20 bg-white/5 p-6 transition-colors hover:border-cyan-400 hover:shadow-lg hover:shadow-teal-500/20"
                 >
                   {/* বাইরের div: হোভারে বড় হওয়া ও গ্লো */}
                   <motion.div
                     whileHover={{ scale: 1.35 }}
                     transition={{ type: "spring", stiffness: 300, damping: 15 }}
-                    className="cursor-pointer transition-[filter] duration-300
-                      hover:[filter:drop-shadow(0_0_10px_var(--icon-color))]"
+                    className="cursor-pointer transition-[filter] duration-300 hover:[filter:drop-shadow(0_0_10px_var(--icon-color))]"
                   >
                     <motion.div
                       animate={{ rotate: 360 }}
@@ -54,7 +51,7 @@ export default function Skills() {
                     </motion.div>
                   </motion.div>
 
-                  <span className="text-sm text-gray-200 transition-colors group-hover:text-green-400">
+                  <span className="text-sm text-gray-200 transition-colors group-hover:text-cyan-400">
                     {s.name}
                   </span>
                 </motion.div>
