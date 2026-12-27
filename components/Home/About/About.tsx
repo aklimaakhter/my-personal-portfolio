@@ -27,7 +27,7 @@ const About = () => {
                 >
                     <div className="overflow-hidden rounded-2xl border border-teal-500/20 bg-white/5 p-2 transition-colors hover:border-cyan-400 hover:shadow-lg hover:shadow-teal-500/20">
                         <Image
-                            src="/images/user3.png"
+                            src="/images/user-1.png"
                             alt="Aklima Akhter"
                             width={700}
                             height={700}
