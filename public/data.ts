@@ -140,7 +140,7 @@ export const projects = [
       "An inventory management app for a book warehouse, where users can add, update, and delete books, track stock levels, and manage deliveries through a simple dashboard.",
     image: "/images/p3.png",
     techStack: ["React", "Node.js", "MongoDB"],
-    demoUrl: "https://book-warehouse-management.web.app",
+    demoUrl: "https://book-warehouse-client-side11.vercel.app",
     githubUrl: "https://github.com/aklimaakhter/book-warehouse-client-side11",
   },
 ];
